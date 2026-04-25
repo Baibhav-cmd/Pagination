@@ -1,0 +1,26 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+.main {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  border: 2px solid springgreen;
+}
+
+.button {
+  display: flex;
+  gap: 4px;
+  margin: auto;
+}
+button {
+  background-color: bisque;
+  height: 23px;
+  border-radius: 100%;
+
+  margin-top: 6px;
+  margin-left: 50px;
+}
